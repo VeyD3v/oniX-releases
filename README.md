@@ -11,15 +11,9 @@
 <p>Découvrez et lisez vos mangas, webtoons et bandes dessinées dans une interface sombre personnalisée, avec traduction assistée par IA.</p>
 
 <p>
-  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/VeyD3v/oniX-releases?style=flat-square&label=Release&color=7c3aed" alt="Latest release" />
-  </a>
-  <a href="https://github.com/VeyD3v/oniX-releases/releases">
-    <img src="https://img.shields.io/github/downloads/VeyD3v/oniX-releases/total?style=flat-square&label=downloads&color=1f2937" alt="Downloads" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="Apache 2.0 License" />
-  </a>
+  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest"><img src="https://img.shields.io/github/v/release/VeyD3v/oniX-releases?style=flat-square&label=Release&color=7c3aed" alt="Latest release" /></a>
+  <a href="https://github.com/VeyD3v/oniX-releases/releases"><img src="https://img.shields.io/github/downloads/VeyD3v/oniX-releases/total?style=flat-square&label=downloads&color=1f2937" alt="Downloads" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="Apache 2.0 License" /></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
 </p>
 
@@ -28,17 +22,14 @@
 <h2>Téléchargement</h2>
 
 <p>
-  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest">
-    <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phone-arm64--v8a-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="Download arm64-v8a" />
-  </a>
+  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phone-arm64--v8a-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="Download arm64-v8a" /></a>
   &nbsp;
-  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest">
-    <img src="https://img.shields.io/badge/%C3%89mulateur%20PC-x86__64-334155?style=for-the-badge&logo=android&logoColor=white" alt="Download x86_64" />
-  </a>
+  <a href="https://github.com/VeyD3v/oniX-releases/releases/latest"><img src="https://img.shields.io/badge/%C3%89mulateur%20PC-x86__64-334155?style=for-the-badge&logo=android&logoColor=white" alt="Download x86_64" /></a>
 </p>
 
-<p><em>Nécessite Android 8.0 ou supérieur.</em></p>
-<p>Depuis la section <strong>Assets</strong> de la dernière release, téléchargez <code>app-arm64-v8a-release.apk</code> (smartphones récents) ou <code>app-x86_64-release.apk</code> (émulateurs PC).</p>
+<p><em>Nécessite Android 8.0 ou supérieur (processeur 64 bits arm64-v8a sur téléphone).</em></p>
+<p>Depuis la section <strong>Assets</strong> de la dernière release, téléchargez <code>app-arm64-v8a-release.apk</code> (smartphones 64 bits — la plupart des modèles récents) ou <code>app-x86_64-release.apk</code> (émulateurs PC).</p>
+<p><em>Ignorez les archives <code>Source code (zip/tar.gz)</code> générées automatiquement par GitHub — elles ne contiennent que ce README et la licence.</em></p>
 
 </div>
 
