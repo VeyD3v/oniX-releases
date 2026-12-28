@@ -28,7 +28,7 @@
 </p>
 
 <p><em>Nécessite Android 8.0 ou supérieur (processeur 64 bits arm64-v8a sur téléphone).</em></p>
-<p>Depuis la section <strong>Assets</strong> de la dernière release, téléchargez <code>app-arm64-v8a-release.apk</code> (smartphones 64 bits — la plupart des modèles récents) ou <code>app-x86_64-release.apk</code> (émulateurs PC).</p>
+<p>Depuis la section <strong>Assets</strong> de la dernière release, téléchargez <code>app-arm64-v8a-release.apk</code> (smartphones 64 bits — la plupart des modèles récents) ou <code>app-x86_64-release.apk</code> (émulateurs PC). Si vous ne connaissez pas l'architecture de votre appareil, utilisez <code>app-universal-release.apk</code> en solution de secours.</p>
 <p><em>Ignorez les archives <code>Source code (zip/tar.gz)</code> générées automatiquement par GitHub — elles ne contiennent que ce README et la licence.</em></p>
 
 </div>
